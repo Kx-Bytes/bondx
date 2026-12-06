@@ -2,8 +2,11 @@
 Problem 1 – BondX: Deterministic Bond Pricing & Analytics Engine
 
 Candidate Name: Kiran Biju
+
 Institution & Roll Identifier: VIT Chennai, 23BCE1313
+
 GitHub Repository Link: https://github.com/Kx-Bytes/bondx
+
 Target Commit Hash: [SHA]
 
 
