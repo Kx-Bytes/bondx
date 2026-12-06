@@ -1,0 +1,34 @@
+# `make run` = `docker compose up --build`
+# PostgreSQL (bonds, market rates, valuation audit trail) + the BondX app.
+services:
+  db:
+    image: postgres:16.6-alpine3.20
+    environment:
+      POSTGRES_USER: bondx
+      POSTGRES_PASSWORD: bondx
+      POSTGRES_DB: bondx
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bondx -d bondx"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  app:
+    build:
+      context: .
+      target: runtime
+      args:
+        GIT_COMMIT: ${GIT_COMMIT:-unknown}
+    environment:
+      DATABASE_URL: postgresql://bondx:bondx@db:5432/bondx
+      PORT: "8080"
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

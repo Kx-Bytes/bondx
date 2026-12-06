@@ -1,0 +1,3246 @@
+{
+ "generator": "QuantLib 1.36",
+ "seed": 20261204,
+ "cases": [
+  {
+   "id": "QL-000",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0423",
+    "issueDate": "2003-03-25",
+    "maturityDate": "2008-03-25",
+    "frequency": 12,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2004-05-16",
+   "yield": "0.052670",
+   "expected": {
+    "cleanPrice": 96.38624538648511,
+    "dirtyPrice": 96.63299538648512,
+    "accruedInterest": 0.2467500000000067,
+    "macaulayDuration": 3.55067233383185,
+    "modifiedDuration": 3.535155945195729,
+    "convexity": 13.497838758538693,
+    "couponCount": 60
+   },
+   "inverse": {
+    "cleanPrice": "96.683691",
+    "expectedYield": 0.05180073416734559
+   }
+  },
+  {
+   "id": "QL-001",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0446",
+    "issueDate": "2005-06-19",
+    "maturityDate": "2007-06-19",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2007-02-13",
+   "yield": "-0.003723",
+   "expected": {
+    "cleanPrice": 101.69445426920932,
+    "dirtyPrice": 102.38823204698708,
+    "accruedInterest": 0.6937777777777709,
+    "macaulayDuration": 0.35,
+    "modifiedDuration": 0.3506527400756508,
+    "convexity": 0.298610692869079,
+    "couponCount": 4
+   },
+   "inverse": {
+    "cleanPrice": "101.698456",
+    "expectedYield": -0.0038344551080285063
+   }
+  },
+  {
+   "id": "QL-002",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0678",
+    "issueDate": "2015-03-26",
+    "maturityDate": "2022-03-31",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": true
+   },
+   "valuationDate": "2016-02-10",
+   "yield": "0.147831",
+   "expected": {
+    "cleanPrice": 68.39096872546894,
+    "dirtyPrice": 70.86148927341415,
+    "accruedInterest": 2.4705205479452097,
+    "macaulayDuration": 4.69956398139374,
+    "modifiedDuration": 4.376102199282662,
+    "convexity": 24.9528501237365,
+    "couponCount": 15
+   },
+   "inverse": {
+    "cleanPrice": "70.167786",
+    "expectedYield": 0.14219285624368094
+   }
+  },
+  {
+   "id": "QL-003",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0225",
+    "issueDate": "2007-09-20",
+    "maturityDate": "2012-09-30",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2008-02-07",
+   "yield": "0.003211",
+   "expected": {
+    "cleanPrice": 108.89020750306963,
+    "dirtyPrice": 109.68395750306962,
+    "accruedInterest": 0.7937499999999931,
+    "macaulayDuration": 4.417537742033693,
+    "modifiedDuration": 4.410456753715604,
+    "convexity": 22.327137580621397,
+    "couponCount": 11
+   },
+   "inverse": {
+    "cleanPrice": "107.205018",
+    "expectedYield": 0.006725612407215212
+   }
+  },
+  {
+   "id": "QL-004",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0737",
+    "issueDate": "2007-01-25",
+    "maturityDate": "2010-01-25",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2009-07-25",
+   "yield": "0.046130",
+   "expected": {
+    "cleanPrice": 101.34742171807267,
+    "dirtyPrice": 101.34742171807267,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.5,
+    "modifiedDuration": 0.4887275002077093,
+    "convexity": 0.4777091389185529,
+    "couponCount": 6
+   },
+   "inverse": {
+    "cleanPrice": "99.436090",
+    "expectedYield": 0.08546011815226692
+   }
+  },
+  {
+   "id": "QL-005",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0147",
+    "issueDate": "2020-11-12",
+    "maturityDate": "2022-11-12",
+    "frequency": 12,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2022-08-17",
+   "yield": "0.003126",
+   "expected": {
+    "cleanPrice": 100.27955966304306,
+    "dirtyPrice": 100.29997632970972,
+    "accruedInterest": 0.02041666666665609,
+    "macaulayDuration": 0.24134774849645135,
+    "modifiedDuration": 0.24128489378162124,
+    "convexity": 0.0783653916369277,
+    "couponCount": 24
+   },
+   "inverse": {
+    "cleanPrice": "99.130549",
+    "expectedYield": 0.05097344462364163
+   }
+  },
+  {
+   "id": "QL-006",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0778",
+    "issueDate": "2008-01-08",
+    "maturityDate": "2038-01-08",
+    "frequency": 12,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2026-07-05",
+   "yield": "0.036990",
+   "expected": {
+    "cleanPrice": 138.23360343234017,
+    "dirtyPrice": 138.80911028165525,
+    "accruedInterest": 0.5755068493150661,
+    "macaulayDuration": 8.256161248408112,
+    "modifiedDuration": 8.230789838730226,
+    "convexity": 83.68872791771261,
+    "couponCount": 360
+   },
+   "inverse": {
+    "cleanPrice": "138.857287",
+    "expectedYield": 0.03644561998860185
+   }
+  },
+  {
+   "id": "QL-007",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0201",
+    "issueDate": "2003-07-02",
+    "maturityDate": "2006-07-02",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2005-02-11",
+   "yield": "0.065696",
+   "expected": {
+    "cleanPrice": 94.0263866501395,
+    "dirtyPrice": 94.2441366501395,
+    "accruedInterest": 0.21774999999999434,
+    "macaulayDuration": 1.3762361946952189,
+    "modifiedDuration": 1.3324673085441603,
+    "convexity": 2.4323966353642015,
+    "couponCount": 6
+   },
+   "inverse": {
+    "cleanPrice": "96.523732",
+    "expectedYield": 0.04616264528428357
+   }
+  },
+  {
+   "id": "QL-008",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1136",
+    "issueDate": "2003-11-22",
+    "maturityDate": "2005-11-22",
+    "frequency": 12,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2004-11-23",
+   "yield": "0.061745",
+   "expected": {
+    "cleanPrice": 105.00256674734291,
+    "dirtyPrice": 105.03412230289847,
+    "accruedInterest": 0.03155555555556244,
+    "macaulayDuration": 0.9487284120717997,
+    "modifiedDuration": 0.9438717983891715,
+    "convexity": 0.9976331162030663,
+    "couponCount": 24
+   },
+   "inverse": {
+    "cleanPrice": "104.499282",
+    "expectedYield": 0.06683523616539803
+   }
+  },
+  {
+   "id": "QL-009",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0869",
+    "issueDate": "2019-08-03",
+    "maturityDate": "2029-09-30",
+    "frequency": 12,
+    "dayCount": "ACT/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2028-12-04",
+   "yield": "-0.003459",
+   "expected": {
+    "cleanPrice": 107.54189535063504,
+    "dirtyPrice": 107.63845090619061,
+    "accruedInterest": 0.09655555555556639,
+    "macaulayDuration": 0.8074027883355567,
+    "modifiedDuration": 0.8076355892941707,
+    "convexity": 0.7327995880587261,
+    "couponCount": 122
+   },
+   "inverse": {
+    "cleanPrice": "104.722931",
+    "expectedYield": 0.02945412538677125
+   }
+  },
+  {
+   "id": "QL-010",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1079",
+    "issueDate": "2005-11-21",
+    "maturityDate": "2010-11-28",
+    "frequency": 12,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2007-02-01",
+   "yield": "0.072072",
+   "expected": {
+    "cleanPrice": 111.94500409414714,
+    "dirtyPrice": 112.0632506694896,
+    "accruedInterest": 0.11824657534247329,
+    "macaulayDuration": 3.19208909925853,
+    "modifiedDuration": 3.173031869848222,
+    "convexity": 11.551728987725454,
+    "couponCount": 61
+   },
+   "inverse": {
+    "cleanPrice": "110.956170",
+    "expectedYield": 0.07486707286974867
+   }
+  },
+  {
+   "id": "QL-011",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0411",
+    "issueDate": "2006-08-13",
+    "maturityDate": "2007-08-13",
+    "frequency": 1,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2006-10-12",
+   "yield": "0.120044",
+   "expected": {
+    "cleanPrice": 94.02128527073495,
+    "dirtyPrice": 94.69486860406829,
+    "accruedInterest": 0.6735833333333386,
+    "macaulayDuration": 0.8361111111111112,
+    "modifiedDuration": 0.7464984510529151,
+    "convexity": 1.2237502280316588,
+    "couponCount": 1
+   },
+   "inverse": {
+    "cleanPrice": "92.496589",
+    "expectedYield": 0.14200087265685818
+   }
+  },
+  {
+   "id": "QL-012",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0698",
+    "issueDate": "2002-09-23",
+    "maturityDate": "2003-09-23",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2003-01-16",
+   "yield": "0.041020",
+   "expected": {
+    "cleanPrice": 101.90895534053868,
+    "dirtyPrice": 104.12635865545582,
+    "accruedInterest": 2.2174033149171324,
+    "macaulayDuration": 0.6656855641883286,
+    "modifiedDuration": 0.6523067526906434,
+    "convexity": 0.7528232785999389,
+    "couponCount": 2
+   },
+   "inverse": {
+    "cleanPrice": "99.054524",
+    "expectedYield": 0.0840906782638835
+   }
+  },
+  {
+   "id": "QL-013",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0539",
+    "issueDate": "2015-11-24",
+    "maturityDate": "2035-12-01",
+    "frequency": 12,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2028-12-03",
+   "yield": "0.147677",
+   "expected": {
+    "cleanPrice": 58.91212775755375,
+    "dirtyPrice": 58.94207220199819,
+    "accruedInterest": 0.029944444444440776,
+    "macaulayDuration": 5.444549113447771,
+    "modifiedDuration": 5.378360764891365,
+    "convexity": 34.89418222649666,
+    "couponCount": 241
+   },
+   "inverse": {
+    "cleanPrice": "59.572600",
+    "expectedYield": 0.14560752743143046
+   }
+  },
+  {
+   "id": "QL-014",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0310",
+    "issueDate": "2011-06-26",
+    "maturityDate": "2016-06-30",
+    "frequency": 1,
+    "dayCount": "ACT/365",
+    "endOfMonth": true
+   },
+   "valuationDate": "2015-06-30",
+   "yield": "0.083986",
+   "expected": {
+    "cleanPrice": 95.09875066970464,
+    "dirtyPrice": 95.09875066970464,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 1.0027397260273974,
+    "modifiedDuration": 0.9250485947488228,
+    "convexity": 1.709091786433853,
+    "couponCount": 6
+   },
+   "inverse": {
+    "cleanPrice": "92.386549",
+    "expectedYield": 0.11572048370030324
+   }
+  },
+  {
+   "id": "QL-015",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0683",
+    "issueDate": "2017-01-09",
+    "maturityDate": "2037-01-09",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2018-07-09",
+   "yield": "0.084868",
+   "expected": {
+    "cleanPrice": 84.67289104103288,
+    "dirtyPrice": 84.67289104103288,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 10.082365326894642,
+    "modifiedDuration": 9.671945971538381,
+    "convexity": 137.81746905375093,
+    "couponCount": 40
+   },
+   "inverse": {
+    "cleanPrice": "82.463058",
+    "expectedYield": 0.08761950199516894
+   }
+  },
+  {
+   "id": "QL-016",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0955",
+    "issueDate": "2004-01-03",
+    "maturityDate": "2011-02-12",
+    "frequency": 1,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2009-03-29",
+   "yield": "0.146343",
+   "expected": {
+    "cleanPrice": 92.07540673222412,
+    "dirtyPrice": 93.2528039924981,
+    "accruedInterest": 1.1773972602739713,
+    "macaulayDuration": 1.78585925067866,
+    "modifiedDuration": 1.5578751304615286,
+    "convexity": 3.8488262379754903,
+    "couponCount": 8
+   },
+   "inverse": {
+    "cleanPrice": "93.762797",
+    "expectedYield": 0.1348920285626703
+   }
+  },
+  {
+   "id": "QL-017",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0789",
+    "issueDate": "2010-01-22",
+    "maturityDate": "2020-01-31",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2018-11-05",
+   "yield": "0.138125",
+   "expected": {
+    "cleanPrice": 93.34116071620662,
+    "dirtyPrice": 95.46707738287327,
+    "accruedInterest": 2.1259166666666607,
+    "macaulayDuration": 1.1948598412886422,
+    "modifiedDuration": 1.1176707080162687,
+    "convexity": 1.814084410287362,
+    "couponCount": 21
+   },
+   "inverse": {
+    "cleanPrice": "92.805421",
+    "expectedYield": 0.1431665096422684
+   }
+  },
+  {
+   "id": "QL-018",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0931",
+    "issueDate": "2022-08-19",
+    "maturityDate": "2032-08-19",
+    "frequency": 1,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2022-08-19",
+   "yield": "0.052602",
+   "expected": {
+    "cleanPrice": 130.898020397123,
+    "dirtyPrice": 130.898020397123,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 7.335371343575614,
+    "modifiedDuration": 6.968798599637482,
+    "convexity": 64.61308568460042,
+    "couponCount": 10
+   },
+   "inverse": {
+    "cleanPrice": "129.896864",
+    "expectedYield": 0.05370513549117278
+   }
+  },
+  {
+   "id": "QL-019",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0239",
+    "issueDate": "2006-10-25",
+    "maturityDate": "2011-10-25",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2010-10-19",
+   "yield": "0.087919",
+   "expected": {
+    "cleanPrice": 93.9002092454317,
+    "dirtyPrice": 95.05537591209836,
+    "accruedInterest": 1.1551666666666627,
+    "macaulayDuration": 0.9981005666110768,
+    "modifiedDuration": 0.9560721144939788,
+    "convexity": 1.3859413533679732,
+    "couponCount": 10
+   },
+   "inverse": {
+    "cleanPrice": "92.295581",
+    "expectedYield": 0.10580483051400533
+   }
+  },
+  {
+   "id": "QL-020",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0757",
+    "issueDate": "2001-05-05",
+    "maturityDate": "2003-05-17",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2002-05-25",
+   "yield": "0.109418",
+   "expected": {
+    "cleanPrice": 96.94608248940156,
+    "dirtyPrice": 97.11064770679286,
+    "accruedInterest": 0.16456521739129926,
+    "macaulayDuration": 0.9597408196466585,
+    "modifiedDuration": 0.9099579311892272,
+    "convexity": 1.267418057514367,
+    "couponCount": 5
+   },
+   "inverse": {
+    "cleanPrice": "94.678945",
+    "expectedYield": 0.13554168943858033
+   }
+  },
+  {
+   "id": "QL-021",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0000",
+    "issueDate": "2014-04-12",
+    "maturityDate": "2015-04-30",
+    "frequency": 1,
+    "dayCount": "ACT/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2014-07-09",
+   "yield": "0.096508",
+   "expected": {
+    "cleanPrice": 92.72835362181297,
+    "dirtyPrice": 92.72835362181297,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.8194444444444445,
+    "modifiedDuration": 0.7473219022975158,
+    "convexity": 1.2400371756037063,
+    "couponCount": 2
+   },
+   "inverse": {
+    "cleanPrice": "93.893825",
+    "expectedYield": 0.07992127520146874
+   }
+  },
+  {
+   "id": "QL-022",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0383",
+    "issueDate": "2001-02-01",
+    "maturityDate": "2011-03-05",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2004-10-13",
+   "yield": "0.051689",
+   "expected": {
+    "cleanPrice": 92.78382398721361,
+    "dirtyPrice": 93.18256371324101,
+    "accruedInterest": 0.39873972602739727,
+    "macaulayDuration": 5.677535576107913,
+    "modifiedDuration": 5.534499211242944,
+    "convexity": 35.75069069661848,
+    "couponCount": 21
+   },
+   "inverse": {
+    "cleanPrice": "90.215977",
+    "expectedYield": 0.056749908351528086
+   }
+  },
+  {
+   "id": "QL-023",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0733",
+    "issueDate": "2012-04-03",
+    "maturityDate": "2015-04-03",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2012-12-22",
+   "yield": "0.034211",
+   "expected": {
+    "cleanPrice": 108.49817901295587,
+    "dirtyPrice": 110.10670679073365,
+    "accruedInterest": 1.6085277777777796,
+    "macaulayDuration": 2.1184517110303998,
+    "modifiedDuration": 2.082823965685369,
+    "convexity": 5.573020036728044,
+    "couponCount": 6
+   },
+   "inverse": {
+    "cleanPrice": "106.393758",
+    "expectedYield": 0.04350161813207773
+   }
+  },
+  {
+   "id": "QL-024",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0750",
+    "issueDate": "2005-03-03",
+    "maturityDate": "2006-03-31",
+    "frequency": 1,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": true
+   },
+   "valuationDate": "2006-01-05",
+   "yield": "0.064829",
+   "expected": {
+    "cleanPrice": 100.18551401303807,
+    "dirtyPrice": 105.93893867057233,
+    "accruedInterest": 5.753424657534256,
+    "macaulayDuration": 0.23287671232876717,
+    "modifiedDuration": 0.21869869465310127,
+    "convexity": 0.2532129831686669,
+    "couponCount": 2
+   },
+   "inverse": {
+    "cleanPrice": "99.194708",
+    "expectedYield": 0.10867369739096408
+   }
+  },
+  {
+   "id": "QL-025",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0354",
+    "issueDate": "2014-09-14",
+    "maturityDate": "2015-09-14",
+    "frequency": 12,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2014-12-15",
+   "yield": "0.058971",
+   "expected": {
+    "cleanPrice": 98.25597243427833,
+    "dirtyPrice": 98.26580576761167,
+    "accruedInterest": 0.00983333333333114,
+    "macaulayDuration": 0.7492099200528962,
+    "modifiedDuration": 0.7455461200325264,
+    "convexity": 0.6219280271156282,
+    "couponCount": 12
+   },
+   "inverse": {
+    "cleanPrice": "100.172911",
+    "expectedYield": 0.03308704085371751
+   }
+  },
+  {
+   "id": "QL-026",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0495",
+    "issueDate": "2012-06-05",
+    "maturityDate": "2015-06-30",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": true
+   },
+   "valuationDate": "2014-02-21",
+   "yield": "0.128487",
+   "expected": {
+    "cleanPrice": 90.45006100296274,
+    "dirtyPrice": 91.15526648241479,
+    "accruedInterest": 0.7052054794520535,
+    "macaulayDuration": 1.3154558778878813,
+    "modifiedDuration": 1.2360478385706668,
+    "convexity": 2.1353512104271744,
+    "couponCount": 7
+   },
+   "inverse": {
+    "cleanPrice": "88.885575",
+    "expectedYield": 0.14254114900622428
+   }
+  },
+  {
+   "id": "QL-027",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0431",
+    "issueDate": "2014-05-14",
+    "maturityDate": "2029-07-27",
+    "frequency": 4,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2021-09-17",
+   "yield": "0.118323",
+   "expected": {
+    "cleanPrice": 61.8422017508445,
+    "dirtyPrice": 62.44081286195561,
+    "accruedInterest": 0.5986111111111025,
+    "macaulayDuration": 6.247291712541195,
+    "modifiedDuration": 6.0678015906389025,
+    "convexity": 44.39799884032741,
+    "couponCount": 61
+   },
+   "inverse": {
+    "cleanPrice": "63.138234",
+    "expectedYield": 0.1149444248566946
+   }
+  },
+  {
+   "id": "QL-028",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1156",
+    "issueDate": "2015-07-06",
+    "maturityDate": "2020-07-06",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2020-03-17",
+   "yield": "0.009880",
+   "expected": {
+    "cleanPrice": 103.20772667234291,
+    "dirtyPrice": 105.46256183717807,
+    "accruedInterest": 2.254835164835156,
+    "macaulayDuration": 0.30494505494505497,
+    "modifiedDuration": 0.3034460315492019,
+    "convexity": 0.24305668252655008,
+    "couponCount": 10
+   },
+   "inverse": {
+    "cleanPrice": "104.444564",
+    "expectedYield": -0.028178690673730043
+   }
+  },
+  {
+   "id": "QL-029",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0175",
+    "issueDate": "2019-05-04",
+    "maturityDate": "2020-06-14",
+    "frequency": 12,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2019-11-26",
+   "yield": "0.051538",
+   "expected": {
+    "cleanPrice": 98.13047443971149,
+    "dirtyPrice": 98.18880777304483,
+    "accruedInterest": 0.05833333333333801,
+    "macaulayDuration": 0.5556858449615788,
+    "modifiedDuration": 0.553309472993318,
+    "convexity": 0.3530202286236902,
+    "couponCount": 14
+   },
+   "inverse": {
+    "cleanPrice": "98.913393",
+    "expectedYield": 0.037193124006367276
+   }
+  },
+  {
+   "id": "QL-030",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1023",
+    "issueDate": "2020-12-04",
+    "maturityDate": "2022-12-04",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2022-10-01",
+   "yield": "0.131679",
+   "expected": {
+    "cleanPrice": 99.46908914515936,
+    "dirtyPrice": 102.80434941913195,
+    "accruedInterest": 3.3352602739725956,
+    "macaulayDuration": 0.17534246575342474,
+    "modifiedDuration": 0.16451113488796834,
+    "convexity": 0.10423835434803717,
+    "couponCount": 4
+   },
+   "inverse": {
+    "cleanPrice": "100.364953",
+    "expectedYield": 0.07958493001617971
+   }
+  },
+  {
+   "id": "QL-031",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0551",
+    "issueDate": "2019-02-25",
+    "maturityDate": "2039-04-27",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2021-09-25",
+   "yield": "0.013203",
+   "expected": {
+    "cleanPrice": 165.56778064030658,
+    "dirtyPrice": 167.83300286252882,
+    "accruedInterest": 2.2652222222222296,
+    "macaulayDuration": 12.78811703430144,
+    "modifiedDuration": 12.704249928399113,
+    "convexity": 202.1008974495559,
+    "couponCount": 41
+   },
+   "inverse": {
+    "cleanPrice": "163.370210",
+    "expectedYield": 0.014242201123694762
+   }
+  },
+  {
+   "id": "QL-032",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0197",
+    "issueDate": "2013-11-16",
+    "maturityDate": "2023-11-16",
+    "frequency": 12,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2022-11-13",
+   "yield": "0.086620",
+   "expected": {
+    "cleanPrice": 93.56232431751451,
+    "dirtyPrice": 93.71060388740699,
+    "accruedInterest": 0.14827956989247326,
+    "macaulayDuration": 0.9969791573731395,
+    "modifiedDuration": 0.9898342041429014,
+    "convexity": 1.0691895759373546,
+    "couponCount": 120
+   },
+   "inverse": {
+    "cleanPrice": "94.180304",
+    "expectedYield": 0.07998158038763434
+   }
+  },
+  {
+   "id": "QL-033",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0125",
+    "issueDate": "2001-01-18",
+    "maturityDate": "2031-01-18",
+    "frequency": 1,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2014-09-16",
+   "yield": "0.003336",
+   "expected": {
+    "cleanPrice": 114.75453866002033,
+    "dirtyPrice": 115.5913442155759,
+    "accruedInterest": 0.8368055555555642,
+    "macaulayDuration": 15.09093568904962,
+    "modifiedDuration": 15.040759714641574,
+    "convexity": 255.57779619512527,
+    "couponCount": 30
+   },
+   "inverse": {
+    "cleanPrice": "117.302465",
+    "expectedYield": 0.0018884407240782816
+   }
+  },
+  {
+   "id": "QL-034",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0947",
+    "issueDate": "2015-05-22",
+    "maturityDate": "2020-05-22",
+    "frequency": 4,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2020-01-23",
+   "yield": "0.003516",
+   "expected": {
+    "cleanPrice": 102.99456177372862,
+    "dirtyPrice": 104.60316451345464,
+    "accruedInterest": 1.6086027397260283,
+    "macaulayDuration": 0.3231421001447435,
+    "modifiedDuration": 0.32285830769228197,
+    "convexity": 0.18623414951763653,
+    "couponCount": 20
+   },
+   "inverse": {
+    "cleanPrice": "104.043647",
+    "expectedYield": -0.027272027750969687
+   }
+  },
+  {
+   "id": "QL-035",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0952",
+    "issueDate": "2005-04-18",
+    "maturityDate": "2012-04-18",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2010-03-14",
+   "yield": "0.049001",
+   "expected": {
+    "cleanPrice": 109.08198267815438,
+    "dirtyPrice": 112.94287156704327,
+    "accruedInterest": 3.8608888888888915,
+    "macaulayDuration": 1.8896364392308918,
+    "modifiedDuration": 1.8444465758981003,
+    "convexity": 4.557226077745751,
+    "couponCount": 14
+   },
+   "inverse": {
+    "cleanPrice": "109.367903",
+    "expectedYield": 0.047630798014279205
+   }
+  },
+  {
+   "id": "QL-036",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0008",
+    "issueDate": "2008-10-26",
+    "maturityDate": "2028-10-26",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2008-10-26",
+   "yield": "0.121334",
+   "expected": {
+    "cleanPrice": 10.077468992266292,
+    "dirtyPrice": 10.077468992266292,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 19.209181920992503,
+    "modifiedDuration": 18.11047380656936,
+    "convexity": 346.713347855716,
+    "couponCount": 40
+   },
+   "inverse": {
+    "cleanPrice": "10.172106",
+    "expectedYield": 0.12081802015894852
+   }
+  },
+  {
+   "id": "QL-037",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0122",
+    "issueDate": "2011-01-28",
+    "maturityDate": "2013-01-28",
+    "frequency": 12,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2012-04-02",
+   "yield": "0.138899",
+   "expected": {
+    "cleanPrice": 90.05254571369558,
+    "dirtyPrice": 90.06949015814003,
+    "accruedInterest": 0.01694444444444443,
+    "macaulayDuration": 0.8318833985727508,
+    "modifiedDuration": 0.8223645968940848,
+    "convexity": 0.7462563791206576,
+    "couponCount": 24
+   },
+   "inverse": {
+    "cleanPrice": "89.085108",
+    "expectedYield": 0.15203812566730113
+   }
+  },
+  {
+   "id": "QL-038",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0367",
+    "issueDate": "2017-10-10",
+    "maturityDate": "2032-10-10",
+    "frequency": 12,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2017-10-10",
+   "yield": "-0.002925",
+   "expected": {
+    "cleanPrice": 160.81364969327876,
+    "dirtyPrice": 160.81364969327876,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 12.416036844611465,
+    "modifiedDuration": 12.419063991459383,
+    "convexity": 174.345247154238,
+    "couponCount": 180
+   },
+   "inverse": {
+    "cleanPrice": "159.422479",
+    "expectedYield": -0.0022249959911915186
+   }
+  },
+  {
+   "id": "QL-039",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0000",
+    "issueDate": "2017-08-23",
+    "maturityDate": "2018-08-31",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2017-08-23",
+   "yield": "0.079542",
+   "expected": {
+    "cleanPrice": 92.31615635517859,
+    "dirtyPrice": 92.31615635517859,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 1.025,
+    "modifiedDuration": 0.9857939873299024,
+    "convexity": 1.4458335832390987,
+    "couponCount": 3
+   },
+   "inverse": {
+    "cleanPrice": "94.344410",
+    "expectedYield": 0.05761240654639596
+   }
+  },
+  {
+   "id": "QL-040",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0313",
+    "issueDate": "2005-03-20",
+    "maturityDate": "2012-04-21",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2010-03-15",
+   "yield": "0.104128",
+   "expected": {
+    "cleanPrice": 86.55694383408036,
+    "dirtyPrice": 87.80378449342102,
+    "accruedInterest": 1.2468406593406645,
+    "macaulayDuration": 2.0177020735725195,
+    "modifiedDuration": 1.917851075193638,
+    "convexity": 4.698916374024017,
+    "couponCount": 15
+   },
+   "inverse": {
+    "cleanPrice": "85.407948",
+    "expectedYield": 0.11100884816505825
+   }
+  },
+  {
+   "id": "QL-041",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0121",
+    "issueDate": "2006-12-23",
+    "maturityDate": "2037-03-11",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2010-08-05",
+   "yield": "0.088750",
+   "expected": {
+    "cleanPrice": 21.918885995936925,
+    "dirtyPrice": 22.412969329270265,
+    "accruedInterest": 0.4940833333333394,
+    "macaulayDuration": 16.455603161852434,
+    "modifiedDuration": 15.756412363233926,
+    "convexity": 357.2092194835135,
+    "couponCount": 61
+   },
+   "inverse": {
+    "cleanPrice": "22.462867",
+    "expectedYield": 0.08723594061492881
+   }
+  },
+  {
+   "id": "QL-042",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0429",
+    "issueDate": "2000-10-07",
+    "maturityDate": "2002-12-19",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2002-07-05",
+   "yield": "0.078524",
+   "expected": {
+    "cleanPrice": 98.42570880461888,
+    "dirtyPrice": 98.61376359913943,
+    "accruedInterest": 0.18805479452055351,
+    "macaulayDuration": 0.45753424657534253,
+    "modifiedDuration": 0.44024918314663924,
+    "convexity": 0.40562790700490087,
+    "couponCount": 5
+   },
+   "inverse": {
+    "cleanPrice": "100.671058",
+    "expectedYield": 0.02800924864149197
+   }
+  },
+  {
+   "id": "QL-043",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0662",
+    "issueDate": "2017-03-24",
+    "maturityDate": "2024-03-29",
+    "frequency": 12,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2017-04-23",
+   "yield": "0.077095",
+   "expected": {
+    "cleanPrice": 94.16251625845025,
+    "dirtyPrice": 94.60384959178359,
+    "accruedInterest": 0.441333333333338,
+    "macaulayDuration": 5.502132106067203,
+    "modifiedDuration": 5.467008852112733,
+    "convexity": 35.15446136737022,
+    "couponCount": 85
+   },
+   "inverse": {
+    "cleanPrice": "94.945325",
+    "expectedYield": 0.07558876810803825
+   }
+  },
+  {
+   "id": "QL-044",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0405",
+    "issueDate": "2019-05-15",
+    "maturityDate": "2029-05-15",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2027-11-15",
+   "yield": "0.002395",
+   "expected": {
+    "cleanPrice": 105.70208805116019,
+    "dirtyPrice": 105.70208805116019,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 1.47130939009671,
+    "modifiedDuration": 1.4695496044453866,
+    "convexity": 2.91650630643226,
+    "couponCount": 20
+   },
+   "inverse": {
+    "cleanPrice": "107.217455",
+    "expectedYield": -0.0072671233769164645
+   }
+  },
+  {
+   "id": "QL-045",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0189",
+    "issueDate": "2014-07-20",
+    "maturityDate": "2016-07-20",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2015-01-17",
+   "yield": "0.049463",
+   "expected": {
+    "cleanPrice": 95.55478109173693,
+    "dirtyPrice": 96.50503109173692,
+    "accruedInterest": 0.9502499999999969,
+    "macaulayDuration": 1.4979967521879494,
+    "modifiedDuration": 1.4618431776401424,
+    "convexity": 2.8831916621048466,
+    "couponCount": 4
+   },
+   "inverse": {
+    "cleanPrice": "93.813441",
+    "expectedYield": 0.061958761036894336
+   }
+  },
+  {
+   "id": "QL-046",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0295",
+    "issueDate": "2000-08-25",
+    "maturityDate": "2030-08-31",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": true
+   },
+   "valuationDate": "2011-08-31",
+   "yield": "0.078926",
+   "expected": {
+    "cleanPrice": 51.748865603218135,
+    "dirtyPrice": 51.748865603218135,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 12.6100368260392,
+    "modifiedDuration": 12.131299359418469,
+    "convexity": 197.2096614876289,
+    "couponCount": 61
+   },
+   "inverse": {
+    "cleanPrice": "52.089951",
+    "expectedYield": 0.07838506698732424
+   }
+  },
+  {
+   "id": "QL-047",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0596",
+    "issueDate": "2016-04-09",
+    "maturityDate": "2019-04-09",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2018-01-18",
+   "yield": "0.021271",
+   "expected": {
+    "cleanPrice": 104.60659882580524,
+    "dirtyPrice": 106.24559882580523,
+    "accruedInterest": 1.6389999999999905,
+    "macaulayDuration": 1.1832743697506065,
+    "modifiedDuration": 1.1708220913975478,
+    "convexity": 1.9824615272384292,
+    "couponCount": 6
+   },
+   "inverse": {
+    "cleanPrice": "102.711517",
+    "expectedYield": 0.03670483990234695
+   }
+  },
+  {
+   "id": "QL-048",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0766",
+    "issueDate": "2007-05-05",
+    "maturityDate": "2008-05-31",
+    "frequency": 12,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": true
+   },
+   "valuationDate": "2007-05-05",
+   "yield": "0.083849",
+   "expected": {
+    "cleanPrice": 99.26097047671506,
+    "dirtyPrice": 99.26097047671506,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 1.0304057027675682,
+    "modifiedDuration": 1.0232557882187057,
+    "convexity": 1.1571230069398828,
+    "couponCount": 13
+   },
+   "inverse": {
+    "cleanPrice": "96.896213",
+    "expectedYield": 0.10744294588934053
+   }
+  },
+  {
+   "id": "QL-049",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1026",
+    "issueDate": "2013-12-03",
+    "maturityDate": "2018-12-31",
+    "frequency": 1,
+    "dayCount": "ACT/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2018-04-25",
+   "yield": "0.013086",
+   "expected": {
+    "cleanPrice": 106.1327112546617,
+    "dirtyPrice": 109.4102112546617,
+    "accruedInterest": 3.2775,
+    "macaulayDuration": 0.6944444444444445,
+    "modifiedDuration": 0.6854743273961387,
+    "convexity": 1.1464951305868203,
+    "couponCount": 6
+   },
+   "inverse": {
+    "cleanPrice": "106.026126",
+    "expectedYield": 0.014508867649887864
+   }
+  },
+  {
+   "id": "QL-050",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0468",
+    "issueDate": "2001-02-09",
+    "maturityDate": "2021-03-07",
+    "frequency": 4,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2010-11-21",
+   "yield": "0.149037",
+   "expected": {
+    "cleanPrice": 46.59825044747903,
+    "dirtyPrice": 47.55989428309547,
+    "accruedInterest": 0.9616438356164325,
+    "macaulayDuration": 6.868867571817341,
+    "modifiedDuration": 6.622131903684967,
+    "convexity": 59.05526436304125,
+    "couponCount": 81
+   },
+   "inverse": {
+    "cleanPrice": "46.129840",
+    "expectedYield": 0.15053421000726014
+   }
+  },
+  {
+   "id": "QL-051",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0045",
+    "issueDate": "2018-06-09",
+    "maturityDate": "2028-06-30",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2018-06-09",
+   "yield": "0.013586",
+   "expected": {
+    "cleanPrice": 91.48497288755972,
+    "dirtyPrice": 91.48497288755972,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 9.832704949040082,
+    "modifiedDuration": 9.766362051623403,
+    "convexity": 101.65408116211368,
+    "couponCount": 21
+   },
+   "inverse": {
+    "cleanPrice": "90.554061",
+    "expectedYield": 0.014633589554374483
+   }
+  },
+  {
+   "id": "QL-052",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0110",
+    "issueDate": "2020-12-15",
+    "maturityDate": "2050-12-15",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2020-12-15",
+   "yield": "0.032400",
+   "expected": {
+    "cleanPrice": 59.13418921834211,
+    "dirtyPrice": 59.13418921834211,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 23.917414646975292,
+    "modifiedDuration": 23.536129351481296,
+    "convexity": 655.1973493328176,
+    "couponCount": 60
+   },
+   "inverse": {
+    "cleanPrice": "58.628825",
+    "expectedYield": 0.03276495104511609
+   }
+  },
+  {
+   "id": "QL-053",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0811",
+    "issueDate": "2011-06-11",
+    "maturityDate": "2014-06-23",
+    "frequency": 1,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2012-04-15",
+   "yield": "0.023166",
+   "expected": {
+    "cleanPrice": 112.37626463334901,
+    "dirtyPrice": 119.067014633349,
+    "accruedInterest": 6.690749999999991,
+    "macaulayDuration": 2.011528313547489,
+    "modifiedDuration": 1.9659843207724739,
+    "convexity": 6.082038687830143,
+    "couponCount": 4
+   },
+   "inverse": {
+    "cleanPrice": "109.707638",
+    "expectedYield": 0.03477138429652392
+   }
+  },
+  {
+   "id": "QL-054",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0318",
+    "issueDate": "2004-09-21",
+    "maturityDate": "2009-09-21",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2004-11-16",
+   "yield": "0.018497",
+   "expected": {
+    "cleanPrice": 106.1414759605323,
+    "dirtyPrice": 106.62936637149122,
+    "accruedInterest": 0.4878904109589133,
+    "macaulayDuration": 4.523606810056494,
+    "modifiedDuration": 4.482153612372467,
+    "convexity": 23.226575434126836,
+    "couponCount": 10
+   },
+   "inverse": {
+    "cleanPrice": "108.070865",
+    "expectedYield": 0.014501699661732951
+   }
+  },
+  {
+   "id": "QL-055",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0681",
+    "issueDate": "2016-03-21",
+    "maturityDate": "2017-03-21",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2016-03-25",
+   "yield": "0.112488",
+   "expected": {
+    "cleanPrice": 95.95047836076809,
+    "dirtyPrice": 96.02614502743477,
+    "accruedInterest": 0.07566666666667388,
+    "macaulayDuration": 0.9720830008577838,
+    "modifiedDuration": 0.9203204949403583,
+    "convexity": 1.2899256732042272,
+    "couponCount": 2
+   },
+   "inverse": {
+    "cleanPrice": "97.755203",
+    "expectedYield": 0.09235444802459025
+   }
+  },
+  {
+   "id": "QL-056",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0238",
+    "issueDate": "2013-02-20",
+    "maturityDate": "2023-02-20",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2013-02-20",
+   "yield": "0.104351",
+   "expected": {
+    "cleanPrice": 50.720903478000494,
+    "dirtyPrice": 50.720903478000494,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 8.397804347827865,
+    "modifiedDuration": 7.9813722595022085,
+    "convexity": 75.30185416678324,
+    "couponCount": 20
+   },
+   "inverse": {
+    "cleanPrice": "50.105311",
+    "expectedYield": 0.10588265771791214
+   }
+  },
+  {
+   "id": "QL-057",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0930",
+    "issueDate": "2017-10-11",
+    "maturityDate": "2037-10-11",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2023-11-19",
+   "yield": "0.129112",
+   "expected": {
+    "cleanPrice": 76.77159921543166,
+    "dirtyPrice": 77.77909921543167,
+    "accruedInterest": 1.0075000000000056,
+    "macaulayDuration": 7.199480274045182,
+    "modifiedDuration": 6.762894835072258,
+    "convexity": 70.71232635720513,
+    "couponCount": 40
+   },
+   "inverse": {
+    "cleanPrice": "78.427471",
+    "expectedYield": 0.12601482025444255
+   }
+  },
+  {
+   "id": "QL-058",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0856",
+    "issueDate": "2012-05-28",
+    "maturityDate": "2022-07-14",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2014-10-28",
+   "yield": "0.084156",
+   "expected": {
+    "cleanPrice": 100.78499358229963,
+    "dirtyPrice": 103.27091139051882,
+    "accruedInterest": 2.4859178082191846,
+    "macaulayDuration": 5.6741203397080815,
+    "modifiedDuration": 5.445005402386464,
+    "convexity": 38.63129314766908,
+    "couponCount": 21
+   },
+   "inverse": {
+    "cleanPrice": "101.102600",
+    "expectedYield": 0.0835923051326119
+   }
+  },
+  {
+   "id": "QL-059",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0223",
+    "issueDate": "2006-02-24",
+    "maturityDate": "2008-04-08",
+    "frequency": 12,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2007-11-12",
+   "yield": "0.081965",
+   "expected": {
+    "cleanPrice": 97.62791362853902,
+    "dirtyPrice": 97.6526914063168,
+    "accruedInterest": 0.02477777777778467,
+    "macaulayDuration": 0.4039897071137893,
+    "modifiedDuration": 0.40124900919390777,
+    "convexity": 0.19459596717240435,
+    "couponCount": 26
+   },
+   "inverse": {
+    "cleanPrice": "96.148576",
+    "expectedYield": 0.12006908279826833
+   }
+  },
+  {
+   "id": "QL-060",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0200",
+    "issueDate": "2021-08-11",
+    "maturityDate": "2024-08-31",
+    "frequency": 4,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": true
+   },
+   "valuationDate": "2024-01-22",
+   "yield": "0.120940",
+   "expected": {
+    "cleanPrice": 94.199136263294,
+    "dirtyPrice": 94.49034505450278,
+    "accruedInterest": 0.29120879120878573,
+    "macaulayDuration": 0.6005143471044799,
+    "modifiedDuration": 0.5828906483515702,
+    "convexity": 0.48272303890399637,
+    "couponCount": 13
+   },
+   "inverse": {
+    "cleanPrice": "92.261749",
+    "expectedYield": 0.15663662177940096
+   }
+  },
+  {
+   "id": "QL-061",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0160",
+    "issueDate": "2007-06-19",
+    "maturityDate": "2012-08-27",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2007-09-03",
+   "yield": "0.148207",
+   "expected": {
+    "cleanPrice": 54.09025518631808,
+    "dirtyPrice": 54.1213662974292,
+    "accruedInterest": 0.031111111111115086,
+    "macaulayDuration": 4.788944434771183,
+    "modifiedDuration": 4.458550255884264,
+    "convexity": 22.674767948639687,
+    "couponCount": 11
+   },
+   "inverse": {
+    "cleanPrice": "55.017126",
+    "expectedYield": 0.14440294902236644
+   }
+  },
+  {
+   "id": "QL-062",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0094",
+    "issueDate": "2018-12-23",
+    "maturityDate": "2028-12-23",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2020-02-03",
+   "yield": "0.148775",
+   "expected": {
+    "cleanPrice": 32.46184972645568,
+    "dirtyPrice": 32.57001411001733,
+    "accruedInterest": 0.10816438356164859,
+    "macaulayDuration": 8.149845948015528,
+    "modifiedDuration": 7.585574057791558,
+    "convexity": 64.70785149945502,
+    "couponCount": 20
+   },
+   "inverse": {
+    "cleanPrice": "32.761153",
+    "expectedYield": 0.1475697694577242
+   }
+  },
+  {
+   "id": "QL-063",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0754",
+    "issueDate": "2005-05-01",
+    "maturityDate": "2012-06-29",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2006-01-28",
+   "yield": "0.131327",
+   "expected": {
+    "cleanPrice": 76.21943700895403,
+    "dirtyPrice": 76.82682589784292,
+    "accruedInterest": 0.6073888888888934,
+    "macaulayDuration": 4.958322638559203,
+    "modifiedDuration": 4.652803289743153,
+    "convexity": 27.64305997319965,
+    "couponCount": 15
+   },
+   "inverse": {
+    "cleanPrice": "76.093989",
+    "expectedYield": 0.13167830901900857
+   }
+  },
+  {
+   "id": "QL-064",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0928",
+    "issueDate": "2009-10-17",
+    "maturityDate": "2024-10-31",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": true
+   },
+   "valuationDate": "2012-07-21",
+   "yield": "0.048024",
+   "expected": {
+    "cleanPrice": 141.15723320542085,
+    "dirtyPrice": 143.22505929237738,
+    "accruedInterest": 2.0678260869565257,
+    "macaulayDuration": 8.242339707877484,
+    "modifiedDuration": 8.049065545987238,
+    "convexity": 86.07157480994142,
+    "couponCount": 31
+   },
+   "inverse": {
+    "cleanPrice": "140.872636",
+    "expectedYield": 0.04827119516196413
+   }
+  },
+  {
+   "id": "QL-065",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0086",
+    "issueDate": "2012-06-13",
+    "maturityDate": "2015-06-13",
+    "frequency": 4,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2012-06-13",
+   "yield": "0.038854",
+   "expected": {
+    "cleanPrice": 91.3600056735352,
+    "dirtyPrice": 91.3600056735352,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 3.0033976126618014,
+    "modifiedDuration": 2.974504760669043,
+    "convexity": 9.656323890720452,
+    "couponCount": 12
+   },
+   "inverse": {
+    "cleanPrice": "90.556807",
+    "expectedYield": 0.04182391210109283
+   }
+  },
+  {
+   "id": "QL-066",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0390",
+    "issueDate": "2006-06-16",
+    "maturityDate": "2016-06-16",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2009-11-17",
+   "yield": "0.097919",
+   "expected": {
+    "cleanPrice": 71.88909993312124,
+    "dirtyPrice": 73.53457938517604,
+    "accruedInterest": 1.6454794520547988,
+    "macaulayDuration": 5.58195193774549,
+    "modifiedDuration": 5.321417974426553,
+    "convexity": 34.24987676426924,
+    "couponCount": 20
+   },
+   "inverse": {
+    "cleanPrice": "71.343751",
+    "expectedYield": 0.09931894191522742
+   }
+  },
+  {
+   "id": "QL-067",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1056",
+    "issueDate": "2001-06-26",
+    "maturityDate": "2006-06-26",
+    "frequency": 1,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2004-09-03",
+   "yield": "0.120675",
+   "expected": {
+    "cleanPrice": 97.57764793024516,
+    "dirtyPrice": 99.5429812635785,
+    "accruedInterest": 1.9653333333333303,
+    "macaulayDuration": 1.7171987220046852,
+    "modifiedDuration": 1.5322896664998193,
+    "convexity": 3.7847473604407,
+    "couponCount": 5
+   },
+   "inverse": {
+    "cleanPrice": "97.143050",
+    "expectedYield": 0.12353435141971988
+   }
+  },
+  {
+   "id": "QL-068",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0123",
+    "issueDate": "2015-02-05",
+    "maturityDate": "2025-02-05",
+    "frequency": 4,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2015-02-05",
+   "yield": "0.132408",
+   "expected": {
+    "cleanPrice": 33.9458661034545,
+    "dirtyPrice": 33.9458661034545,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 8.818248803623353,
+    "modifiedDuration": 8.535700060229633,
+    "convexity": 81.61282971082406,
+    "couponCount": 40
+   },
+   "inverse": {
+    "cleanPrice": "34.769717",
+    "expectedYield": 0.12960267802360864
+   }
+  },
+  {
+   "id": "QL-069",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0645",
+    "issueDate": "2009-07-28",
+    "maturityDate": "2011-07-28",
+    "frequency": 1,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2010-09-11",
+   "yield": "0.128510",
+   "expected": {
+    "cleanPrice": 94.87779283129437,
+    "dirtyPrice": 95.68404283129438,
+    "accruedInterest": 0.8062500000000083,
+    "macaulayDuration": 0.8888888888888888,
+    "modifiedDuration": 0.7876659390602555,
+    "convexity": 1.3183874670558073,
+    "couponCount": 2
+   },
+   "inverse": {
+    "cleanPrice": "93.500890",
+    "expectedYield": 0.1470628697881953
+   }
+  },
+  {
+   "id": "QL-070",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0377",
+    "issueDate": "2013-09-13",
+    "maturityDate": "2014-10-26",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2014-07-20",
+   "yield": "0.110346",
+   "expected": {
+    "cleanPrice": 98.11580377883278,
+    "dirtyPrice": 98.99374898431225,
+    "accruedInterest": 0.8779452054794578,
+    "macaulayDuration": 0.2684931506849316,
+    "modifiedDuration": 0.2544541517693607,
+    "convexity": 0.18532152812676,
+    "couponCount": 3
+   },
+   "inverse": {
+    "cleanPrice": "100.045292",
+    "expectedYield": 0.03583098615650694
+   }
+  },
+  {
+   "id": "QL-071",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0850",
+    "issueDate": "2004-01-24",
+    "maturityDate": "2009-02-18",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2004-01-24",
+   "yield": "0.067089",
+   "expected": {
+    "cleanPrice": 107.59516523302466,
+    "dirtyPrice": 107.59516523302466,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 4.254368377993281,
+    "modifiedDuration": 4.116289504702778,
+    "convexity": 20.828584723481484,
+    "couponCount": 11
+   },
+   "inverse": {
+    "cleanPrice": "105.886152",
+    "expectedYield": 0.0709858892303972
+   }
+  },
+  {
+   "id": "QL-072",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0479",
+    "issueDate": "2015-07-13",
+    "maturityDate": "2025-07-31",
+    "frequency": 1,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": true
+   },
+   "valuationDate": "2018-03-17",
+   "yield": "0.093565",
+   "expected": {
+    "cleanPrice": 76.38379912282993,
+    "dirtyPrice": 79.38903199954225,
+    "accruedInterest": 3.005232876712327,
+    "macaulayDuration": 5.990245453743171,
+    "modifiedDuration": 5.477722361033108,
+    "convexity": 39.49182573105917,
+    "couponCount": 11
+   },
+   "inverse": {
+    "cleanPrice": "77.317417",
+    "expectedYield": 0.09143457389629092
+   }
+  },
+  {
+   "id": "QL-073",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0989",
+    "issueDate": "2006-03-14",
+    "maturityDate": "2026-03-14",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2010-09-23",
+   "yield": "0.080521",
+   "expected": {
+    "cleanPrice": 116.18480615485198,
+    "dirtyPrice": 116.43205615485199,
+    "accruedInterest": 0.24725000000000996,
+    "macaulayDuration": 8.791951617098373,
+    "modifiedDuration": 8.45168264785443,
+    "convexity": 103.33135127931754,
+    "couponCount": 40
+   },
+   "inverse": {
+    "cleanPrice": "117.265905",
+    "expectedYield": 0.07942969243744125
+   }
+  },
+  {
+   "id": "QL-074",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0826",
+    "issueDate": "2010-05-07",
+    "maturityDate": "2013-05-31",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": true
+   },
+   "valuationDate": "2012-11-30",
+   "yield": "0.025588",
+   "expected": {
+    "cleanPrice": 102.80699867833329,
+    "dirtyPrice": 102.80699867833329,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.49863013698630143,
+    "modifiedDuration": 0.4923312509615,
+    "convexity": 0.4854460281067224,
+    "couponCount": 7
+   },
+   "inverse": {
+    "cleanPrice": "100.513599",
+    "expectedYield": 0.071933868940179
+   }
+  },
+  {
+   "id": "QL-075",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0960",
+    "issueDate": "2015-08-14",
+    "maturityDate": "2018-08-14",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2016-08-14",
+   "yield": "0.123725",
+   "expected": {
+    "cleanPrice": 95.21691277196429,
+    "dirtyPrice": 95.21691277196429,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 1.863028005771106,
+    "modifiedDuration": 1.7544908175692295,
+    "convexity": 4.031457458272987,
+    "couponCount": 6
+   },
+   "inverse": {
+    "cleanPrice": "95.843716",
+    "expectedYield": 0.11998906366983861
+   }
+  },
+  {
+   "id": "QL-076",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0358",
+    "issueDate": "2020-09-02",
+    "maturityDate": "2035-09-02",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2023-05-07",
+   "yield": "0.050216",
+   "expected": {
+    "cleanPrice": 86.8689874595099,
+    "dirtyPrice": 87.51105267690119,
+    "accruedInterest": 0.6420652173912967,
+    "macaulayDuration": 9.798797423903144,
+    "modifiedDuration": 9.558795194167976,
+    "convexity": 110.52625601532232,
+    "couponCount": 30
+   },
+   "inverse": {
+    "cleanPrice": "85.147810",
+    "expectedYield": 0.0522984491108855
+   }
+  },
+  {
+   "id": "QL-077",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1002",
+    "issueDate": "2000-04-23",
+    "maturityDate": "2003-04-23",
+    "frequency": 12,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2001-03-22",
+   "yield": "0.099185",
+   "expected": {
+    "cleanPrice": 100.1917498143695,
+    "dirtyPrice": 100.9432498143695,
+    "accruedInterest": 0.7514999999999938,
+    "macaulayDuration": 1.9021446594099363,
+    "modifiedDuration": 1.8865515249927358,
+    "convexity": 3.9774033661718775,
+    "couponCount": 36
+   },
+   "inverse": {
+    "cleanPrice": "99.860209",
+    "expectedYield": 0.1009291717436227
+   }
+  },
+  {
+   "id": "QL-078",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0000",
+    "issueDate": "2008-09-02",
+    "maturityDate": "2009-09-30",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": true
+   },
+   "valuationDate": "2009-03-27",
+   "yield": "0.147059",
+   "expected": {
+    "cleanPrice": 92.98785292731795,
+    "dirtyPrice": 92.98785292731795,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.5123287671232877,
+    "modifiedDuration": 0.4772377164514694,
+    "convexity": 0.4500309205476413,
+    "couponCount": 3
+   },
+   "inverse": {
+    "cleanPrice": "93.725251",
+    "expectedYield": 0.1305716123887031
+   }
+  },
+  {
+   "id": "QL-079",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0459",
+    "issueDate": "2012-10-16",
+    "maturityDate": "2019-10-16",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2012-10-16",
+   "yield": "0.033930",
+   "expected": {
+    "cleanPrice": 107.40278772243948,
+    "dirtyPrice": 107.40278772243948,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 6.104930527372725,
+    "modifiedDuration": 6.003088137126376,
+    "convexity": 42.180120571440554,
+    "couponCount": 14
+   },
+   "inverse": {
+    "cleanPrice": "105.057068",
+    "expectedYield": 0.03761546600721205
+   }
+  },
+  {
+   "id": "QL-080",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1109",
+    "issueDate": "2007-12-27",
+    "maturityDate": "2012-12-27",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2009-10-23",
+   "yield": "0.067850",
+   "expected": {
+    "cleanPrice": 112.10094115593745,
+    "dirtyPrice": 115.67640563681177,
+    "accruedInterest": 3.575464480874313,
+    "macaulayDuration": 2.7065281341488774,
+    "modifiedDuration": 2.6177219180780784,
+    "convexity": 8.881662409591154,
+    "couponCount": 10
+   },
+   "inverse": {
+    "cleanPrice": "108.968599",
+    "expectedYield": 0.07837981759698207
+   }
+  },
+  {
+   "id": "QL-081",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0592",
+    "issueDate": "2019-08-16",
+    "maturityDate": "2021-09-19",
+    "frequency": 1,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2021-05-17",
+   "yield": "0.083892",
+   "expected": {
+    "cleanPrice": 99.13158634444356,
+    "dirtyPrice": 103.07825301111023,
+    "accruedInterest": 3.946666666666676,
+    "macaulayDuration": 0.3472222222222222,
+    "modifiedDuration": 0.3203476197095487,
+    "convexity": 0.3981756781198659,
+    "couponCount": 3
+   },
+   "inverse": {
+    "cleanPrice": "99.994678",
+    "expectedYield": 0.05817310778861365
+   }
+  },
+  {
+   "id": "QL-082",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1092",
+    "issueDate": "2006-05-28",
+    "maturityDate": "2026-05-28",
+    "frequency": 1,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2011-06-28",
+   "yield": "0.079382",
+   "expected": {
+    "cleanPrice": 125.51659765685724,
+    "dirtyPrice": 126.44404971165176,
+    "accruedInterest": 0.9274520547945199,
+    "macaulayDuration": 8.6483623813818,
+    "modifiedDuration": 8.012327777730034,
+    "convexity": 94.30498922117124,
+    "couponCount": 20
+   },
+   "inverse": {
+    "cleanPrice": "122.893725",
+    "expectedYield": 0.08201111715110795
+   }
+  },
+  {
+   "id": "QL-083",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1084",
+    "issueDate": "2022-06-09",
+    "maturityDate": "2027-06-09",
+    "frequency": 4,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2026-09-09",
+   "yield": "0.083350",
+   "expected": {
+    "cleanPrice": 101.8030897008183,
+    "dirtyPrice": 101.8030897008183,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.7305755863344409,
+    "modifiedDuration": 0.7156629594175771,
+    "convexity": 0.6948628408273733,
+    "couponCount": 20
+   },
+   "inverse": {
+    "cleanPrice": "98.827750",
+    "expectedYield": 0.1250170292324872
+   }
+  },
+  {
+   "id": "QL-084",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0577",
+    "issueDate": "2001-04-09",
+    "maturityDate": "2003-04-15",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2001-07-17",
+   "yield": "-0.000670",
+   "expected": {
+    "cleanPrice": 110.19862071545248,
+    "dirtyPrice": 111.66476825643608,
+    "accruedInterest": 1.4661475409835978,
+    "macaulayDuration": 1.6683627654742974,
+    "modifiedDuration": 1.6689218542954865,
+    "convexity": 3.704539851274539,
+    "couponCount": 5
+   },
+   "inverse": {
+    "cleanPrice": "110.762883",
+    "expectedYield": -0.003687676993070126
+   }
+  },
+  {
+   "id": "QL-085",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0994",
+    "issueDate": "2003-01-02",
+    "maturityDate": "2004-03-14",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2003-04-19",
+   "yield": "0.098230",
+   "expected": {
+    "cleanPrice": 100.0773982752126,
+    "dirtyPrice": 101.0713982752126,
+    "accruedInterest": 0.994000000000006,
+    "macaulayDuration": 0.8922367994105492,
+    "modifiedDuration": 0.8504661542448151,
+    "convexity": 1.1392972646408646,
+    "couponCount": 3
+   },
+   "inverse": {
+    "cleanPrice": "97.403681",
+    "expectedYield": 0.12999818504735028
+   }
+  },
+  {
+   "id": "QL-086",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0199",
+    "issueDate": "2022-11-22",
+    "maturityDate": "2052-11-22",
+    "frequency": 4,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2045-09-26",
+   "yield": "0.076892",
+   "expected": {
+    "cleanPrice": 68.8376078601423,
+    "dirtyPrice": 69.02842977795052,
+    "accruedInterest": 0.1908219178082149,
+    "macaulayDuration": 6.546485484083326,
+    "modifiedDuration": 6.423015850391255,
+    "convexity": 45.40439959602527,
+    "couponCount": 120
+   },
+   "inverse": {
+    "cleanPrice": "68.927238",
+    "expectedYield": 0.07668998810152677
+   }
+  },
+  {
+   "id": "QL-087",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0540",
+    "issueDate": "2004-04-22",
+    "maturityDate": "2014-04-22",
+    "frequency": 12,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2009-04-22",
+   "yield": "0.040825",
+   "expected": {
+    "cleanPrice": 105.94955030434727,
+    "dirtyPrice": 105.94955030434727,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 4.414668853726258,
+    "modifiedDuration": 4.399700705285153,
+    "convexity": 21.33611720791935,
+    "couponCount": 120
+   },
+   "inverse": {
+    "cleanPrice": "108.766797",
+    "expectedYield": 0.034868208203947926
+   }
+  },
+  {
+   "id": "QL-088",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0000",
+    "issueDate": "2020-12-14",
+    "maturityDate": "2035-12-31",
+    "frequency": 1,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": true
+   },
+   "valuationDate": "2020-12-14",
+   "yield": "0.103325",
+   "expected": {
+    "cleanPrice": 22.77532709260997,
+    "dirtyPrice": 22.77532709260997,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 15.046448087431692,
+    "modifiedDuration": 13.637367128843898,
+    "convexity": 198.33802703848912,
+    "couponCount": 16
+   },
+   "inverse": {
+    "cleanPrice": "22.804440",
+    "expectedYield": 0.10323133128465117
+   }
+  },
+  {
+   "id": "QL-089",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1137",
+    "issueDate": "2000-01-24",
+    "maturityDate": "2005-01-24",
+    "frequency": 4,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2004-01-24",
+   "yield": "0.074431",
+   "expected": {
+    "cleanPrice": 103.80931327780932,
+    "dirtyPrice": 103.80931327780932,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.9755125921972541,
+    "modifiedDuration": 0.9576920970778537,
+    "convexity": 1.1742555859566195,
+    "couponCount": 20
+   },
+   "inverse": {
+    "cleanPrice": "104.172833",
+    "expectedYield": 0.07078267326881638
+   }
+  },
+  {
+   "id": "QL-090",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0891",
+    "issueDate": "2021-04-23",
+    "maturityDate": "2022-04-23",
+    "frequency": 12,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2021-04-29",
+   "yield": "0.109673",
+   "expected": {
+    "cleanPrice": 98.08951817681042,
+    "dirtyPrice": 98.23598393023507,
+    "accruedInterest": 0.14646575342465162,
+    "macaulayDuration": 0.9435179788939208,
+    "modifiedDuration": 0.9349728722424667,
+    "convexity": 0.9751363605309773,
+    "couponCount": 12
+   },
+   "inverse": {
+    "cleanPrice": "96.951944",
+    "expectedYield": 0.12213906159101659
+   }
+  },
+  {
+   "id": "QL-091",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0158",
+    "issueDate": "2020-11-12",
+    "maturityDate": "2024-01-06",
+    "frequency": 1,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2023-12-07",
+   "yield": "0.077101",
+   "expected": {
+    "cleanPrice": 99.52132732743712,
+    "dirtyPrice": 100.97404954965933,
+    "accruedInterest": 1.4527222222222136,
+    "macaulayDuration": 0.08055555555555562,
+    "modifiedDuration": 0.07478923105219994,
+    "convexity": 0.07502910043643328,
+    "couponCount": 4
+   },
+   "inverse": {
+    "cleanPrice": "98.013478",
+    "expectedYield": 0.29828850735379575
+   }
+  },
+  {
+   "id": "QL-092",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0066",
+    "issueDate": "2016-04-18",
+    "maturityDate": "2026-04-18",
+    "frequency": 4,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2025-05-26",
+   "yield": "0.105471",
+   "expected": {
+    "cleanPrice": 91.65435688771412,
+    "dirtyPrice": 91.72325798661521,
+    "accruedInterest": 0.06890109890109741,
+    "macaulayDuration": 0.8929918810632848,
+    "modifiedDuration": 0.8700506042432499,
+    "convexity": 0.9703618288594916,
+    "couponCount": 40
+   },
+   "inverse": {
+    "cleanPrice": "89.907497",
+    "expectedYield": 0.12763154067825538
+   }
+  },
+  {
+   "id": "QL-093",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0175",
+    "issueDate": "2012-07-06",
+    "maturityDate": "2017-07-06",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2013-08-19",
+   "yield": "0.131307",
+   "expected": {
+    "cleanPrice": 65.85881905744613,
+    "dirtyPrice": 66.07270794633502,
+    "accruedInterest": 0.21388888888889124,
+    "macaulayDuration": 3.775414786707706,
+    "modifiedDuration": 3.542816484633801,
+    "convexity": 14.563367607370717,
+    "couponCount": 10
+   },
+   "inverse": {
+    "cleanPrice": "67.146074",
+    "expectedYield": 0.12586915957515174
+   }
+  },
+  {
+   "id": "QL-094",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0000",
+    "issueDate": "2020-10-15",
+    "maturityDate": "2035-12-19",
+    "frequency": 4,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2026-09-20",
+   "yield": "0.051663",
+   "expected": {
+    "cleanPrice": 62.192956125086674,
+    "dirtyPrice": 62.192956125086674,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 9.25205479452055,
+    "modifiedDuration": 9.134081284174474,
+    "convexity": 85.6858439212052,
+    "couponCount": 61
+   },
+   "inverse": {
+    "cleanPrice": "63.545131",
+    "expectedYield": 0.049308917481912434
+   }
+  },
+  {
+   "id": "QL-095",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0471",
+    "issueDate": "2011-01-26",
+    "maturityDate": "2014-01-26",
+    "frequency": 12,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2011-01-26",
+   "yield": "0.070937",
+   "expected": {
+    "cleanPrice": 93.57561613055098,
+    "dirtyPrice": 93.57561613055098,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 2.7949836849585368,
+    "modifiedDuration": 2.77855846812078,
+    "convexity": 8.315489745023292,
+    "couponCount": 36
+   },
+   "inverse": {
+    "cleanPrice": "93.159456",
+    "expectedYield": 0.0725414286691694
+   }
+  },
+  {
+   "id": "QL-096",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0938",
+    "issueDate": "2020-03-10",
+    "maturityDate": "2021-05-10",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2021-03-28",
+   "yield": "0.097494",
+   "expected": {
+    "cleanPrice": 99.93709833636102,
+    "dirtyPrice": 103.51289944133339,
+    "accruedInterest": 3.575801104972376,
+    "macaulayDuration": 0.11878453038674029,
+    "modifiedDuration": 0.11326328503131859,
+    "convexity": 0.06682790857867912,
+    "couponCount": 3
+   },
+   "inverse": {
+    "cleanPrice": "99.693239",
+    "expectedYield": 0.1184218914682511
+   }
+  },
+  {
+   "id": "QL-097",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0612",
+    "issueDate": "2019-02-07",
+    "maturityDate": "2039-02-28",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2021-02-17",
+   "yield": "0.128454",
+   "expected": {
+    "cleanPrice": 52.98800621308718,
+    "dirtyPrice": 55.878006213087176,
+    "accruedInterest": 2.8899999999999926,
+    "macaulayDuration": 8.098831578178265,
+    "modifiedDuration": 7.610060239195458,
+    "convexity": 98.52350748213773,
+    "couponCount": 41
+   },
+   "inverse": {
+    "cleanPrice": "52.503446",
+    "expectedYield": 0.12960199220386961
+   }
+  },
+  {
+   "id": "QL-098",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0930",
+    "issueDate": "2014-07-19",
+    "maturityDate": "2015-07-19",
+    "frequency": 4,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2014-07-19",
+   "yield": "0.005956",
+   "expected": {
+    "cleanPrice": 108.67209347420852,
+    "dirtyPrice": 108.67209347420852,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.9679886082074254,
+    "modifiedDuration": 0.9665494161268124,
+    "convexity": 1.1930619328105612,
+    "couponCount": 4
+   },
+   "inverse": {
+    "cleanPrice": "110.788826",
+    "expectedYield": -0.013949290501760102
+   }
+  },
+  {
+   "id": "QL-099",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0540",
+    "issueDate": "2003-01-06",
+    "maturityDate": "2006-01-31",
+    "frequency": 1,
+    "dayCount": "30/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2004-01-31",
+   "yield": "0.014810",
+   "expected": {
+    "cleanPrice": 107.66725460293864,
+    "dirtyPrice": 107.66725460293864,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 1.9505774234759472,
+    "modifiedDuration": 1.9221109601560362,
+    "convexity": 5.634189227882018,
+    "couponCount": 4
+   },
+   "inverse": {
+    "cleanPrice": "110.281544",
+    "expectedYield": 0.002406626853809267
+   }
+  },
+  {
+   "id": "QL-100",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0771",
+    "issueDate": "2020-02-06",
+    "maturityDate": "2035-04-15",
+    "frequency": 12,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2028-04-15",
+   "yield": "0.030126",
+   "expected": {
+    "cleanPrice": 129.61272452139661,
+    "dirtyPrice": 129.61272452139661,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 5.657104388211862,
+    "modifiedDuration": 5.6429377928828295,
+    "convexity": 36.82242299526965,
+    "couponCount": 183
+   },
+   "inverse": {
+    "cleanPrice": "126.411673",
+    "expectedYield": 0.034566309840130593
+   }
+  },
+  {
+   "id": "QL-101",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0293",
+    "issueDate": "2002-09-22",
+    "maturityDate": "2003-09-22",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2002-12-12",
+   "yield": "0.066713",
+   "expected": {
+    "cleanPrice": 97.16396071462088,
+    "dirtyPrice": 97.82321071462088,
+    "accruedInterest": 0.6592500000000001,
+    "macaulayDuration": 0.7813310028436795,
+    "modifiedDuration": 0.7561098254510225,
+    "convexity": 0.941117521934196,
+    "couponCount": 2
+   },
+   "inverse": {
+    "cleanPrice": "95.796938",
+    "expectedYield": 0.08541024004754202
+   }
+  },
+  {
+   "id": "QL-102",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0244",
+    "issueDate": "2003-03-10",
+    "maturityDate": "2033-03-10",
+    "frequency": 1,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2022-10-22",
+   "yield": "0.109806",
+   "expected": {
+    "cleanPrice": 48.5407629861996,
+    "dirtyPrice": 50.05155750674754,
+    "accruedInterest": 1.5107945205479423,
+    "macaulayDuration": 8.442287558978157,
+    "modifiedDuration": 7.606993978207142,
+    "convexity": 73.62819062972208,
+    "couponCount": 30
+   },
+   "inverse": {
+    "cleanPrice": "47.363948",
+    "expectedYield": 0.11294396458963928
+   }
+  },
+  {
+   "id": "QL-103",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0754",
+    "issueDate": "2021-01-04",
+    "maturityDate": "2022-01-31",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2021-09-03",
+   "yield": "0.119862",
+   "expected": {
+    "cleanPrice": 98.26171546309808,
+    "dirtyPrice": 98.95288212976475,
+    "accruedInterest": 0.6911666666666649,
+    "macaulayDuration": 0.4083333333333333,
+    "modifiedDuration": 0.38524520306825005,
+    "convexity": 0.3301451315733387,
+    "couponCount": 3
+   },
+   "inverse": {
+    "cleanPrice": "96.979303",
+    "expectedYield": 0.15399422803712903
+   }
+  },
+  {
+   "id": "QL-104",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0528",
+    "issueDate": "2007-03-20",
+    "maturityDate": "2010-03-20",
+    "frequency": 12,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2007-03-20",
+   "yield": "0.075289",
+   "expected": {
+    "cleanPrice": 93.97778315858127,
+    "dirtyPrice": 93.97778315858127,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 2.772137090906682,
+    "modifiedDuration": 2.7548529141522153,
+    "convexity": 8.217961659312525,
+    "couponCount": 36
+   },
+   "inverse": {
+    "cleanPrice": "92.254533",
+    "expectedYield": 0.08201212648800874
+   }
+  },
+  {
+   "id": "QL-105",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0020",
+    "issueDate": "2020-09-24",
+    "maturityDate": "2021-09-30",
+    "frequency": 12,
+    "dayCount": "ACT/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2021-01-31",
+   "yield": "0.015344",
+   "expected": {
+    "cleanPrice": 99.1081632863036,
+    "dirtyPrice": 99.1081632863036,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.6718248588208355,
+    "modifiedDuration": 0.6709669157911772,
+    "convexity": 0.5062058848012801,
+    "couponCount": 13
+   },
+   "inverse": {
+    "cleanPrice": "97.711075",
+    "expectedYield": 0.03652156799620547
+   }
+  },
+  {
+   "id": "QL-106",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0861",
+    "issueDate": "2005-04-10",
+    "maturityDate": "2025-04-28",
+    "frequency": 1,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2005-04-28",
+   "yield": "0.093158",
+   "expected": {
+    "cleanPrice": 93.6956582745942,
+    "dirtyPrice": 93.6956582745942,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 9.90053862980467,
+    "modifiedDuration": 9.056823103160449,
+    "convexity": 128.66896157093663,
+    "couponCount": 21
+   },
+   "inverse": {
+    "cleanPrice": "92.300611",
+    "expectedYield": 0.09482143886195529
+   }
+  },
+  {
+   "id": "QL-107",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0173",
+    "issueDate": "2021-08-22",
+    "maturityDate": "2024-10-06",
+    "frequency": 12,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2022-08-29",
+   "yield": "0.135906",
+   "expected": {
+    "cleanPrice": 78.41222272582445,
+    "dirtyPrice": 78.52275050360223,
+    "accruedInterest": 0.11052777777778022,
+    "macaulayDuration": 2.0573542172625494,
+    "modifiedDuration": 2.0343145874029176,
+    "convexity": 4.368434194645369,
+    "couponCount": 38
+   },
+   "inverse": {
+    "cleanPrice": "80.009444",
+    "expectedYield": 0.12601298070167605
+   }
+  },
+  {
+   "id": "QL-108",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0749",
+    "issueDate": "2020-06-24",
+    "maturityDate": "2022-06-24",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2021-06-24",
+   "yield": "0.075207",
+   "expected": {
+    "cleanPrice": 99.97094872471311,
+    "dirtyPrice": 99.97094872471311,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.9819483632889607,
+    "modifiedDuration": 0.9463618456269286,
+    "convexity": 1.3597140451615746,
+    "couponCount": 4
+   },
+   "inverse": {
+    "cleanPrice": "100.099659",
+    "expectedYield": 0.07384787943183849
+   }
+  },
+  {
+   "id": "QL-109",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1101",
+    "issueDate": "2022-04-19",
+    "maturityDate": "2023-04-19",
+    "frequency": 4,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2023-01-22",
+   "yield": "0.143353",
+   "expected": {
+    "cleanPrice": 99.22218383022529,
+    "dirtyPrice": 99.31393383022528,
+    "accruedInterest": 0.09174999999999045,
+    "macaulayDuration": 0.2416666666666667,
+    "modifiedDuration": 0.2333054090893696,
+    "convexity": 0.11073977312796991,
+    "couponCount": 4
+   },
+   "inverse": {
+    "cleanPrice": "99.898713",
+    "expectedYield": 0.1143560470662626
+   }
+  },
+  {
+   "id": "QL-110",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0351",
+    "issueDate": "2010-08-06",
+    "maturityDate": "2040-09-10",
+    "frequency": 12,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2010-08-06",
+   "yield": "0.036769",
+   "expected": {
+    "cleanPrice": 96.96310847287268,
+    "dirtyPrice": 96.96310847287268,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 18.434960497753707,
+    "modifiedDuration": 18.37864679242781,
+    "convexity": 456.2041525195109,
+    "couponCount": 362
+   },
+   "inverse": {
+    "cleanPrice": "98.542664",
+    "expectedYield": 0.03589224757403511
+   }
+  },
+  {
+   "id": "QL-111",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0000",
+    "issueDate": "2021-01-15",
+    "maturityDate": "2026-01-15",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2021-07-15",
+   "yield": "0.012919",
+   "expected": {
+    "cleanPrice": 94.36985074569915,
+    "dirtyPrice": 94.36985074569915,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 4.500000000000001,
+    "modifiedDuration": 4.471118808059341,
+    "convexity": 22.212114884202197,
+    "couponCount": 10
+   },
+   "inverse": {
+    "cleanPrice": "94.790519",
+    "expectedYield": 0.011924472542559144
+   }
+  },
+  {
+   "id": "QL-112",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0000",
+    "issueDate": "2011-08-12",
+    "maturityDate": "2021-08-12",
+    "frequency": 2,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2020-11-19",
+   "yield": "0.136541",
+   "expected": {
+    "cleanPrice": 90.79653611401079,
+    "dirtyPrice": 90.79653611401079,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 0.7309782608695651,
+    "modifiedDuration": 0.684263265595713,
+    "convexity": 0.7884830711509307,
+    "couponCount": 20
+   },
+   "inverse": {
+    "cleanPrice": "90.191884",
+    "expectedYield": 0.1463281443754365
+   }
+  },
+  {
+   "id": "QL-113",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0028",
+    "issueDate": "2005-05-23",
+    "maturityDate": "2006-05-31",
+    "frequency": 2,
+    "dayCount": "ACT/360",
+    "endOfMonth": true
+   },
+   "valuationDate": "2005-12-06",
+   "yield": "0.125231",
+   "expected": {
+    "cleanPrice": 94.36324043175439,
+    "dirtyPrice": 94.36790709842107,
+    "accruedInterest": 0.0046666666666750345,
+    "macaulayDuration": 0.4888888888888889,
+    "modifiedDuration": 0.46008070547520613,
+    "convexity": 0.42815928963636685,
+    "couponCount": 3
+   },
+   "inverse": {
+    "cleanPrice": "96.888733",
+    "expectedYield": 0.06859558059001286
+   }
+  },
+  {
+   "id": "QL-114",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0464",
+    "issueDate": "2004-09-05",
+    "maturityDate": "2005-09-05",
+    "frequency": 2,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2004-11-16",
+   "yield": "0.100707",
+   "expected": {
+    "cleanPrice": 95.89659972324955,
+    "dirtyPrice": 96.81188739448243,
+    "accruedInterest": 0.9152876712328784,
+    "macaulayDuration": 0.7911049742089923,
+    "modifiedDuration": 0.7531797382585885,
+    "convexity": 0.9310096494116109,
+    "couponCount": 2
+   },
+   "inverse": {
+    "cleanPrice": "97.154897",
+    "expectedYield": 0.08363233564058933
+   }
+  },
+  {
+   "id": "QL-115",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0087",
+    "issueDate": "2003-02-28",
+    "maturityDate": "2004-02-28",
+    "frequency": 1,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2003-12-24",
+   "yield": "0.101011",
+   "expected": {
+    "cleanPrice": 98.44372475388123,
+    "dirtyPrice": 99.15905808721456,
+    "accruedInterest": 0.7153333333333345,
+    "macaulayDuration": 0.17777777777777787,
+    "modifiedDuration": 0.16146775806761046,
+    "convexity": 0.17272591943189494,
+    "couponCount": 1
+   },
+   "inverse": {
+    "cleanPrice": "98.699087",
+    "expectedYield": 0.08519698617958979
+   }
+  },
+  {
+   "id": "QL-116",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0621",
+    "issueDate": "2011-06-09",
+    "maturityDate": "2031-06-09",
+    "frequency": 12,
+    "dayCount": "ACT/ACT",
+    "endOfMonth": false
+   },
+   "valuationDate": "2027-03-04",
+   "yield": "0.047161",
+   "expected": {
+    "cleanPrice": 105.76107623739321,
+    "dirtyPrice": 106.18616552310749,
+    "accruedInterest": 0.4250892857142752,
+    "macaulayDuration": 3.7602234442026448,
+    "modifiedDuration": 3.7455033040922867,
+    "convexity": 15.543373462067471,
+    "couponCount": 240
+   },
+   "inverse": {
+    "cleanPrice": "104.114356",
+    "expectedYield": 0.05133736883458368
+   }
+  },
+  {
+   "id": "QL-117",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.1003",
+    "issueDate": "2004-11-05",
+    "maturityDate": "2007-11-05",
+    "frequency": 12,
+    "dayCount": "ACT/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2007-05-29",
+   "yield": "0.050968",
+   "expected": {
+    "cleanPrice": 102.16282259218963,
+    "dirtyPrice": 102.8314892588563,
+    "accruedInterest": 0.668666666666673,
+    "macaulayDuration": 0.4338990688546135,
+    "modifiedDuration": 0.4320639492408711,
+    "convexity": 0.22569395950861199,
+    "couponCount": 36
+   },
+   "inverse": {
+    "cleanPrice": "100.478089",
+    "expectedYield": 0.08926717754791469
+   }
+  },
+  {
+   "id": "QL-118",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0045",
+    "issueDate": "2014-06-10",
+    "maturityDate": "2024-06-29",
+    "frequency": 12,
+    "dayCount": "ACT/365",
+    "endOfMonth": false
+   },
+   "valuationDate": "2016-01-29",
+   "yield": "0.051394",
+   "expected": {
+    "cleanPrice": 67.99763841594581,
+    "dirtyPrice": 67.99763841594581,
+    "accruedInterest": 0.0,
+    "macaulayDuration": 8.21997573253346,
+    "modifiedDuration": 8.184921079702606,
+    "convexity": 68.78914823335437,
+    "couponCount": 121
+   },
+   "inverse": {
+    "cleanPrice": "68.648589",
+    "expectedYield": 0.05023010507452254
+   }
+  },
+  {
+   "id": "QL-119",
+   "bond": {
+    "faceValue": "100",
+    "couponRate": "0.0841",
+    "issueDate": "2008-09-18",
+    "maturityDate": "2028-09-18",
+    "frequency": 2,
+    "dayCount": "30/360",
+    "endOfMonth": false
+   },
+   "valuationDate": "2025-08-23",
+   "yield": "0.131965",
+   "expected": {
+    "cleanPrice": 88.21500591751324,
+    "dirtyPrice": 91.83597813973546,
+    "accruedInterest": 3.6209722222222185,
+    "macaulayDuration": 2.639144805457688,
+    "modifiedDuration": 2.4757862398845085,
+    "convexity": 7.974427302434562,
+    "couponCount": 40
+   },
+   "inverse": {
+    "cleanPrice": "89.037107",
+    "expectedYield": 0.12837014908930983
+   }
+  }
+ ]
+}

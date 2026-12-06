@@ -1,0 +1,77 @@
+{
+  "environment": {
+    "node": "v22.23.5",
+    "platform": "linux 6.18.44-fc-v1252 x64",
+    "cpu": "Intel(R) Xeon(R) Processor",
+    "logicalCpus": 2,
+    "memoryGb": 7.8,
+    "singleThreaded": true,
+    "storage": "in-memory (persistence excluded from timings)",
+    "dataset": "seeded synthetic bonds (src/tools/synthetic.js), valuation date 2024-12-13, terms 2–30y, all day counts and frequencies",
+    "timestamp": "2026-12-04T17:45:45.602Z"
+  },
+  "singleBondLatencyMs": {
+    "yield": {
+      "n": 1000,
+      "mean": 4.317,
+      "p50": 2.965,
+      "p95": 12.359,
+      "p99": 20.479,
+      "max": 23.878
+    },
+    "price": {
+      "n": 1000,
+      "mean": 4.661,
+      "p50": 3.196,
+      "p95": 13.686,
+      "p99": 22,
+      "max": 34.226
+    },
+    "curve": {
+      "n": 1000,
+      "mean": 4.124,
+      "p50": 2.061,
+      "p95": 15.268,
+      "p99": 34.33,
+      "max": 44.83
+    }
+  },
+  "batch": [
+    {
+      "bonds": 1000,
+      "workload": "pricing + risk",
+      "succeeded": 1000,
+      "failed": 0,
+      "totalMs": 1515,
+      "throughputPerSec": 660.1,
+      "meanMsPerBond": 1.515
+    },
+    {
+      "bonds": 1000,
+      "workload": "full analytics (6 scenarios)",
+      "succeeded": 1000,
+      "failed": 0,
+      "totalMs": 4234.1,
+      "throughputPerSec": 236.2,
+      "meanMsPerBond": 4.234
+    },
+    {
+      "bonds": 10000,
+      "workload": "pricing + risk",
+      "succeeded": 10000,
+      "failed": 0,
+      "totalMs": 16843.7,
+      "throughputPerSec": 593.7,
+      "meanMsPerBond": 1.684
+    },
+    {
+      "bonds": 10000,
+      "workload": "full analytics (6 scenarios)",
+      "succeeded": 10000,
+      "failed": 0,
+      "totalMs": 46923.4,
+      "throughputPerSec": 213.1,
+      "meanMsPerBond": 4.692
+    }
+  ]
+}

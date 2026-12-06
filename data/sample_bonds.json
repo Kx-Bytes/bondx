@@ -1,0 +1,71 @@
+{
+  "description": "Sample evaluation set used by `make run`. Mixes all pricing modes, every day count and frequency, a front stub, an end-of-month bond, a zero coupon, and deliberately invalid records that must be rejected without stopping the batch.",
+  "items": [
+    {
+      "bond": { "id": "UST-5Y-SEMI", "name": "5Y 4.25% semi-annual (Treasury-style)", "faceValue": "1000", "couponRate": "0.0425", "issueDate": "2023-11-30", "maturityDate": "2028-11-30", "frequency": 2, "dayCount": "ACT/ACT" },
+      "valuationDate": "2024-12-13",
+      "pricing": { "mode": "yield", "yield": "0.0425" }
+    },
+    {
+      "bond": { "id": "CORP-10Y-30360", "name": "10Y 5.5% corporate, 30/360", "faceValue": "1000", "couponRate": "0.055", "issueDate": "2021-03-15", "maturityDate": "2031-03-15", "frequency": 2, "dayCount": "30/360" },
+      "valuationDate": "2024-06-14",
+      "pricing": { "mode": "curve", "spreadBps": "135" }
+    },
+    {
+      "bond": { "id": "CORP-7Y-PRICE", "name": "7Y 3.875% priced from market quote", "faceValue": "5000", "couponRate": "0.03875", "issueDate": "2020-08-01", "maturityDate": "2027-08-01", "frequency": 2, "dayCount": "30/360" },
+      "valuationDate": "2024-09-13",
+      "pricing": { "mode": "price", "cleanPrice": "97.625" }
+    },
+    {
+      "bond": { "id": "EUR-ANNUAL-ACT", "name": "Annual 2.5% ACT/ACT", "faceValue": "100000", "couponRate": "0.025", "issueDate": "2019-05-20", "maturityDate": "2029-05-20", "frequency": 1, "dayCount": "ACT/ACT" },
+      "valuationDate": "2024-03-08",
+      "pricing": { "mode": "yield", "yield": "0.031" }
+    },
+    {
+      "bond": { "id": "FRN-STYLE-Q-ACT360", "name": "Quarterly 6% ACT/360", "faceValue": "1000", "couponRate": "0.06", "issueDate": "2023-01-10", "maturityDate": "2026-01-10", "frequency": 4, "dayCount": "ACT/360" },
+      "valuationDate": "2024-12-13",
+      "pricing": { "mode": "curve", "spreadBps": "180" }
+    },
+    {
+      "bond": { "id": "MONTHLY-ACT365", "name": "Monthly 7.2% ACT/365", "faceValue": "1000", "couponRate": "0.072", "issueDate": "2022-07-05", "maturityDate": "2027-07-05", "frequency": 12, "dayCount": "ACT/365" },
+      "valuationDate": "2024-09-13",
+      "pricing": { "mode": "yield", "yield": "0.0815" }
+    },
+    {
+      "bond": { "id": "STUB-SEMI", "name": "Short front stub (odd maturity day)", "faceValue": "1000", "couponRate": "0.0475", "issueDate": "2024-02-02", "maturityDate": "2034-04-15", "frequency": 2, "dayCount": "ACT/ACT" },
+      "valuationDate": "2024-03-08",
+      "pricing": { "mode": "yield", "yield": "0.05" }
+    },
+    {
+      "bond": { "id": "EOM-SEMI", "name": "End-of-month 4% semi-annual", "faceValue": "1000", "couponRate": "0.04", "issueDate": "2022-02-28", "maturityDate": "2032-08-31", "frequency": 2, "dayCount": "ACT/ACT" },
+      "valuationDate": "2024-06-14",
+      "pricing": { "mode": "price", "cleanPrice": "96.10" }
+    },
+    {
+      "bond": { "id": "ZERO-10Y", "name": "10Y zero coupon", "faceValue": "1000", "couponRate": "0", "issueDate": "2020-01-15", "maturityDate": "2030-01-15", "frequency": 2, "dayCount": "ACT/ACT" },
+      "valuationDate": "2024-12-13",
+      "pricing": { "mode": "curve", "spreadBps": "0" }
+    },
+    {
+      "bond": { "id": "LONG-30Y", "name": "30Y 4.75% long bond", "faceValue": "1000", "couponRate": "0.0475", "issueDate": "2023-11-15", "maturityDate": "2053-11-15", "frequency": 2, "dayCount": "ACT/ACT" },
+      "valuationDate": "2024-12-13",
+      "pricing": { "mode": "yield", "yield": "0.046" },
+      "scenariosBps": [-200, -100, -50, -25, 25, 50, 100, 200]
+    },
+    {
+      "bond": { "id": "BAD-DATES", "faceValue": "1000", "couponRate": "0.05", "issueDate": "2030-01-01", "maturityDate": "2025-01-01", "frequency": 2, "dayCount": "ACT/ACT" },
+      "valuationDate": "2024-12-13",
+      "pricing": { "mode": "yield", "yield": "0.05" }
+    },
+    {
+      "bond": { "id": "BAD-CONVENTION", "faceValue": "1000", "couponRate": "5", "issueDate": "2020-01-01", "maturityDate": "2030-01-01", "frequency": 3, "dayCount": "BUS/252" },
+      "valuationDate": "2024-12-13",
+      "pricing": { "mode": "yield", "yield": "0.05" }
+    },
+    {
+      "bond": { "id": "NO-CURVE", "faceValue": "1000", "couponRate": "0.05", "issueDate": "2015-01-01", "maturityDate": "2030-01-01", "frequency": 2, "dayCount": "ACT/ACT" },
+      "valuationDate": "2023-06-30",
+      "pricing": { "mode": "curve", "spreadBps": "100" }
+    }
+  ]
+}

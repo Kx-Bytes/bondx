@@ -1,0 +1,9 @@
+node_modules/
+frontend/node_modules/
+public/
+out/
+coverage/
+*.log
+.env
+.DS_Store
+__pycache__/

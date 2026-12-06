@@ -1,0 +1,47 @@
+{
+  "name": "bondx",
+  "version": "1.0.0",
+  "description": "BondX: deterministic bond pricing and analytics engine (Yubi Engineering Campus Challenge, Problem 1)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "sample": "node src/cli/run-sample.js",
+    "price": "node src/cli/price-file.js",
+    "import:treasury": "node src/cli/import-treasury.js",
+    "compare": "node src/cli/compare-observed.js",
+    "test": "jest",
+    "test:unit": "jest tests/unit",
+    "test:invariants": "jest tests/invariants tests/parity",
+    "test:coverage": "jest --coverage",
+    "bench": "node benchmarks/benchmark.js",
+    "bench:quick": "node benchmarks/benchmark.js --quick"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "decimal.js": "10.6.0",
+    "express": "5.3.0",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "fast-check": "4.11.0",
+    "jest": "30.5.2",
+    "pg-mem": "3.0.14",
+    "supertest": "7.3.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.18 <23"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "roots": [
+      "<rootDir>/tests"
+    ],
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/cli/**",
+      "!src/server.js"
+    ],
+    "testTimeout": 120000
+  }
+}
