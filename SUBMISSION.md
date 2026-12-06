@@ -1,8 +1,11 @@
 **Submission Header:** Problem 1 – BondX: Deterministic Bond Pricing & Analytics Engine
-**Candidate Name:** [Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+Problem 1 – BondX: Deterministic Bond Pricing & Analytics Engine
+
+Candidate Name: Kiran Biju
+Institution & Roll Identifier: VIT Chennai, 23BCE1313
+GitHub Repository Link: https://github.com/Kx-Bytes/bondx
+Target Commit Hash: [SHA]
+
 
 ## 1. Problem Definition
 Value a fixed-rate bond from its terms and market rates: generate contractual cash flows, apply day-count conventions, discount to a valuation date, and report clean/dirty price, YTM, duration, convexity and rate scenarios, reproducibly.
